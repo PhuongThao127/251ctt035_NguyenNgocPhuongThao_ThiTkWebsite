@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bai Kiem Tra Website 2026</title>
+    <link rel="stylesheet" href="khoahoc.css">
+</head>
+<body>
+    <header class="dau-trang">
+        <div class="logo-chu">
+            <h1>NGÀY HỘI</h1>
+            <h2>CÔNG NGHỆ THÔNG TIN 2026</h2>
+            <p>Kết nối - Sáng tạo - Bứt phá tương lai</p>
+        </div>
+        <nav class="thanh-menu">
+            <ul>
+                <li><a href="#" class="active">TRANG CHỦ</a></li>
+                <li><a href="#">GIỚI THIỆU</a></li>
+                <li><a href="#">LỊCH TRÌNH</a></li>
+                <li><a href="#">DIỄN GIẢ</a></li>
+                <li><a href="#">CUỘC THI</a></li>
+                <li><a href="#">LIÊN HỆ</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="than-trang">
+        <aside class="menu-trai">
+            <ul class="meunu_sidebar">
+                <li onclick="bamMenu"> Giới thiệu</li>
+                <li onclick="bamMenu"> Lịch trình</li>
+                <li onclick="bamMenu"> Diễn giả</li>
+                <li onclick="bamMenu"> Cuộc thi</li>
+                <li onclick="bamMenu"> Liên hệ</li>
+            </ul>
+            
+            <div class="o-trang-thai">
+                <p>Mục đang chọn:</p>
+                <h4 id="menu-hien-tai">Giới thiệu</h4>
+            </div>
+        </aside>
+        <main class="noi-dung-chinh">
+            
+            <section class="banner-chao">
+                <div class="chu-banner">
+                    <h3>CHÀO MỪNG ĐẾN VỚI</h3>
+                    <h2>NGÀY HỘI CNTT 2026</h2>
+                    <p>Sự kiện thường niên dành cho sinh viên đam mê công nghệ, nơi hội tụ trí thức, sáng tạo và những thử thách hấp dẫn.</p>
+                    <button class="nut-tim-hieu">TÌM HIỂU NGAY</button>
+                </div>
+            </section>
+            <section class="khu-hoat-dong">
+                <h3 class="tieu-de-muc">CÁC HOẠT ĐỘNG NỔI BẬT</h3>
+                
+                <div class="danh-sach-hop">
+                    
+                    <article class="hop-con">
+                        <div class="khung-anh">
+                            <img src="images/event1.jpg" alt="Hackathon">
+                        </div>
+                        <div class="chu-duoi">
+                            <h3>HACKATHON</h3>
+                            <p>Thử thách lập trình trong 24 giờ liên tục. Giải quyết vấn đề thực tế bằng công nghệ.</p>
+                            <p class="diem">Điểm thưởng: <strong>100</strong></p>
+                            <p>chi tiết</p>
+                        </div>
+                    </article>
+
+                    <article class="hop-con">
+                        <div class="khung-anh">
+                            <img src="images/event2.jpg" alt="AI Challenge">
+                        </div>
+                        <div class="chu-duoi">
+                            <h3>AI CHALLENGE</h3>
+                            <p>Ứng dụng trí tuệ nhân tạo để giải quyết các bài toán thông minh.</p>
+                            <p class="diem">Điểm thưởng: <strong>80</strong></p>
+                            <p>chi tiết</p>
+                        </div>
+                    </article>
+
+                    <article class="hop-con">
+                        <div class="khung-anh">
+                            <img src="images/event3.jpg" alt="Robotics">
+                        </div>
+                        <div class="chu-duoi">
+                            <h3>ROBOTICS</h3>
+                            <p>Thiết kế và lập trình robot tự động hoàn thành nhiệm vụ.</p>
+                            <p class="diem">Điểm thưởng: <strong>60</strong></p>
+                            <p>chi tiết</p>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+            <section class="khung-ket-qua">
+                <h4>Hoạt động đã chọn: <span id="res-ten">Chưa chọn</span></h4>
+                <h4>Điểm thưởng: <span id="res-diem">0</span></h4>
+            </section>
+        </main>
+    </div>
+    <footer class="duoi-footer">
+        <div class="footer-trai">
+            <p>Mã kiểm tra (theo MSSV): <span class="o-ma">12</span></p>
+            <p class="chu-nho">(Lấy 3 chữ số cuối MSSV, cộng lại. Ví dụ: 2212345 -> 3+4+5=12)</p>
+        </div>
+        <div class="footer-giua">
+            <p>Thời gian truy cập: <span id="thoi-gian-real"></span></p>
+            <p>Mã sinh viên: <strong>2212345</strong></p>
+            <p>Họ tên: <strong>Nguyễn Văn An</strong></p>
+        </div>
+        <div class="footer-phai">
+            <p>&copy; 2026 Ngày hội Công nghệ thông tin</p>
+            <p>Trường Đại học Phú Yên - DAKLAK</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
